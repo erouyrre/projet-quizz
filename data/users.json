@@ -1,0 +1,51 @@
+{
+    "Ernest": {
+        "score": [
+            {
+                "theme": "Histoire",
+                "score": 6,
+                "date": "2026-03-27"
+            },
+            {
+                "theme": "Geographie",
+                "score": 0,
+                "date": "2026-03-30"
+            }
+        ],
+        "statistics": {
+            "global_score": 6,
+            "game_count": 3,
+            "average_score": 2.0
+        }
+    },
+    "Kevin": {
+        "score": [],
+        "statistics": {
+            "global_score": 0,
+            "game_count": 0,
+            "average_score": 0
+        }
+    },
+    "Paul": {
+        "score": [],
+        "statistics": {
+            "global_score": 0,
+            "game_count": 0,
+            "average_score": 0
+        }
+    },
+    "Bob": {
+        "score": [
+            {
+                "theme": "Histoire",
+                "score": 0,
+                "date": "2026-03-30"
+            }
+        ],
+        "statistics": {
+            "global_score": 0,
+            "game_count": 1,
+            "average_score": 0.0
+        }
+    }
+}
